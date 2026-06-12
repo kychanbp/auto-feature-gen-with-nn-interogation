@@ -1,0 +1,13 @@
+# raw competition data (680MB) — not distributed; see README
+agent-race-data/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+
+# local agent settings (keep .claude/skills/, which is versioned)
+.claude/settings.local.json
