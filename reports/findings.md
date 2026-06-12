@@ -96,7 +96,7 @@ dictionary missed:
 3. Confirmation of the **earliness gradient** — protective extremes pay
    30–60 days early consistently.
 
-## 4. Curated feature specification (~36 features)
+## 4. Curated feature specification (52 features as implemented)
 
 Every feature traces to a finding above (provenance in brackets).
 Implemented in `src/05_derived_features.py` as plain aggregations over the
